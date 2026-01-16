@@ -1,0 +1,22 @@
+{
+  "name": "game-of-life",
+  "version": "1.0.0",
+  "description": "Conway's Game of Life with genetic inheritance",
+  "type": "module",
+  "scripts": {
+    "start": "bun run server.ts",
+    "html": "open game-of-life.html",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "game-of-life",
+    "conway",
+    "cellular-automata",
+    "simulation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}
